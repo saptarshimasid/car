@@ -37,8 +37,8 @@ export default function Chatbot() {
     setLoading(true);
 
     try {
-      // Send query to Express proxy (port 5001)
-      const response = await fetch("http://localhost:5001/api/chat", {
+      // Send query to Next.js API route (works locally and on Netlify)
+      const response = await fetch("/api/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

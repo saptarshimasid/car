@@ -42,3 +42,6 @@ yarn-error.log*
 .pnpm-debug.log*
 pnpm-lock.yaml
 yarn.lock
+
+# Local Netlify folder
+.netlify
